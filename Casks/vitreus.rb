@@ -1,9 +1,9 @@
 cask "vitreus" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.2.1"
-  sha256 arm:   "c45c50c2c8060dd81093af73f63d2ab389a48bf4abf41bbb784afbbe05df52d2",
-         intel: "56430387a1f6d978c23e955d6efc1541a0ed625b0e0d8d6033c3013cd5b48735"
+  version "0.2.2"
+  sha256 arm:   "dc9ae90bc2aed2f62a82fd9289d09fb9ba82727c9eebae8f89e0014c3648b7de",
+         intel: "e84afae202f53453349223964153b87a636207216d732bd25957098a8abcc652"
 
   url "https://github.com/Nominy/vitreus/releases/download/v#{version}/vitreus-macos-#{arch}.tar.gz"
   name "Vitreus"
